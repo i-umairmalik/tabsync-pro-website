@@ -1,0 +1,50 @@
+/*
+ * TabSync Landing — Design System: Animations
+ *
+ * All keyframes and animation helper classes used across the landing page.
+ * Framer Motion variants (fadeUp, stagger) live in src/lib/animations.ts.
+ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Wave: used for activity chart decorations ─────────────────────── */
+@keyframes wave {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.wave-animate {
+  animation: wave 4s linear infinite;
+}
+
+/* ── Pulse dot: status indicators ──────────────────────────────────── */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+/* ── Fade up: CSS fallback for environments without Framer Motion ─── */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+  animation: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Glow pulse: hero accent elements ──────────────────────────────── */
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.10; }
+  50%       { opacity: 0.18; }
+}
+
+.glow-pulse {
+  animation: glow-pulse 4s ease-in-out infinite;
+}

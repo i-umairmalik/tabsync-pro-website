@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Design system layers — order matters */
+@import "./design-system/styles/globals.css";
+@import "./design-system/styles/animations.css";
+@import "./design-system/styles/utilities.css";
+
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:is(.dark *));
